@@ -16,19 +16,19 @@ module.exports = {
     alias: {
       react: path.join(__dirname, 'node_modules', 'react')
     },
-    extensions: ['', '.js', '.jsx']
+    extensions: ['.js', '.jsx']
   },
 
   module: {
-    loaders: [
+    rules: [
       {
         test: /\.jsx?$/,
         exclude: /node_modules/,
-        loaders: ['babel-loader'],
+        use: ['babel-loader'],
       },
       {
         test: /\.html$/,
-        loader: 'file?name=[name].[ext]',
+        use: ['file-loader?name=[name].[ext]'],
       },
     ],
   },

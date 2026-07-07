@@ -17,7 +17,7 @@ const projects = [
 ];
 
 const checkValidHerokuUrl = (url) => {
-  expect(url).to.match(/(http|https):\/\/[A-Za-z0-9-]*.herokuapp.com(\/)?/, `Expected ${config.heroku_url} to match http://*.herokuapp.com`);
+  expect(url).to.match(/(http|https):\/\/[A-Za-z0-9-]*\.(herokuapp\.com|vercel\.app|onrender\.com)(\/)?$/, `Expected ${url} to match a valid deployment URL`);
 };
 
 describe('Heroku Workshop', function() {

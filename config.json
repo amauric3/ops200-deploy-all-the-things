@@ -1,7 +1,15 @@
 {
-  "first_app": "",
-  "change_calculator": "",
-  "mortgage_calculator": "",
-  "top_spots": "",
-  "vstda": ""
+  "first_app": "https://web102-change-calculator-five.vercel.app",
+  "change_calculator": "https://web102-change-calculator-five.vercel.app",
+  "astro_weight_calculator": "https://web102-astroweight-calculator-five.vercel.app",
+  "top_spots": "https://web102-san-diego-top-spots-kappa.vercel.app",
+  "mortgage_calculator": "https://react100-mortgage-calculator-pi.vercel.app",
+  "react_change_calculator": "https://react100-change-calculator-brown.vercel.app",
+  "react_top_spots": "https://react100-san-diego-top-spots-projec-bay.vercel.app",
+  "vstda": "https://react100-vstda-project-snowy.vercel.app",
+  "hackathon": "https://mercato-per-tutti.vercel.app",
+  "express_server": "https://node101-express-server-0sai.onrender.com",
+  "movie_finder": "https://node101-movie-finder-data-ocm8.onrender.com",
+  "log_all_the_things": "https://node101-log-all-the-things-k2fs.onrender.com",
+  "hello_http_server": "https://node101-hello-http-server-hp7z.onrender.com"
 }
